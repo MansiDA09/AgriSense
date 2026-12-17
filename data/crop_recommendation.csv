@@ -1,2 +1,2 @@
 city,state,crop,status,temperature_c,soil_moisture,reason
-Bhiwani,Haryana,No matching crop,No recommendation,10.5,0.169,Current conditions did not match the predefined prototype ranges.
+Bhiwani,Haryana,No matching crop,No recommendation,9.2,0.177,Current conditions did not match the predefined prototype ranges.
